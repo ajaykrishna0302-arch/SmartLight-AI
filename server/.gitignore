@@ -1,0 +1,13 @@
+
+node_modules/
+**/node_modules/
+.venv/
+venv/
+.env
+**/.env
+dist/
+build/
+*.log
+server/*.db
+server/*.db-shm
+server/*.db-wal

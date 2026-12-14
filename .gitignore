@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+**/node_modules/
+.venv/
+venv/
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+.vite/
+
+# Logs and local databases
+*.log
+server/*.db
+server/*.db-shm
+server/*.db-wal
+
+# OS/editor files
+.DS_Store
+Thumbs.db
